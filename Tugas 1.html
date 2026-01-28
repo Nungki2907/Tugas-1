@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabel Data Siswa</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        .student-photo {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+<div class="container py-5">
+    <h1 class="text-center mb-4">Tabel Data Siswa</h1>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered table-hover align-middle text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>No</th>
+                    <th>Foto</th>
+                    <th>Nama</th>
+                    <th>Kelas</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>
+                        <img src="../ASSET/Kim Minji.jpeg" class="rounded-circle img-fluid student-photo" alt="Foto">
+                    </td>
+                    <td>Mina</td>
+                    <td>10 IPA 1</td>
+                    <td><span class="badge bg-success">Aktif</span></td>
+                    <td>
+                        <button class="btn btn-warning btn-sm">Edit</button>
+                        <button class="btn btn-danger btn-sm">Hapus</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>
+                        <img src="../ASSET/Lee Haechan.jpeg" class="rounded-circle img-fluid student-photo" alt="Foto">
+                    </td>
+                    <td>Haikal</td>
+                    <td>10 IPS 2</td>
+                    <td><span class="badge bg-warning text-dark">Izin</span></td>
+                    <td>
+                        <button class="btn btn-warning btn-sm">Edit</button>
+                        <button class="btn btn-danger btn-sm">Hapus</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>
+                        <img src="../ASSET/Hanni.jpeg" class="rounded-circle img-fluid student-photo" alt="Foto">
+                    </td>
+                    <td>Hanni</td>
+                    <td>10 Bahasa 4</td>
+                    <td><span class="badge bg-danger">Alfa</span></td>
+                    <td>
+                        <button class="btn btn-warning btn-sm">Edit</button>
+                        <button class="btn btn-danger btn-sm">Hapus</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="d-flex mt-3 gap-2">
+        <button class="btn btn-primary">Simpan</button>
+        <button class="btn btn-outline-info">Detail</button>
+    </div>
+</div>
+
+</body>
+</html>
